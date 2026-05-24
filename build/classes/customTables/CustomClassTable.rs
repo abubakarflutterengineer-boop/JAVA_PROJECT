@@ -1,0 +1,2 @@
+customTables.CustomDepartmentTable
+customTables.CustomClassTable

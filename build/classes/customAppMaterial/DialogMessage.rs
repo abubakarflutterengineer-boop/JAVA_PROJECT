@@ -1,0 +1,2 @@
+customAppMaterial.DialogMessage
+customAppMaterial.AppDialogs

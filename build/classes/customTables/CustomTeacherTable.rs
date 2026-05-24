@@ -1,0 +1,2 @@
+customTables.CustomTeacherTable
+customTables.CustomAdmissionTable
